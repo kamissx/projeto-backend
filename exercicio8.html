@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 8</title>
+</head>
+<body>
+
+<script>
+
+let preco;
+let aumento;
+let novoPreco;
+
+preco = parseFloat(prompt("Digite o preço atual do produto:"));
+
+aumento = preco * 0.15;
+
+novoPreco = preco + aumento;
+
+alert("Preço original: R$ " + preco.toFixed(2) +
+      "\nAumento: R$ " + aumento.toFixed(2) +
+      "\nNovo preço: R$ " + novoPreco.toFixed(2));
+
+</script>
+
+</body>
+</html>
