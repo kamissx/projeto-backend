@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 4</title>
+</head>
+<body>
+
+<script>
+
+let capital = 1000;
+let taxa = 0.05;
+let meses;
+let juros;
+let total;
+
+meses = parseInt(prompt("Digite a quantidade de meses:"));
+
+juros = capital * taxa * meses;
+
+total = capital + juros;
+
+alert("Juros totais: R$ " + juros.toFixed(2) +
+      "\nValor final: R$ " + total.toFixed(2));
+
+</script>
+
+</body>
+</html>
